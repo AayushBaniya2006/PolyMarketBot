@@ -1,0 +1,20 @@
+[project]
+name = "btc-5m-trader"
+version = "0.1.0"
+description = "Autonomous BTC 5-minute Polymarket prediction market trader for OpenClaw"
+requires-python = ">=3.11"
+dependencies = [
+    "py-clob-client>=0.29.0",
+    "web3>=7.0.0",
+    "httpx>=0.27.0",
+    "ta>=0.11.0",
+    "pandas>=2.2.0",
+    "python-dotenv>=1.0.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["lib", "scripts"]

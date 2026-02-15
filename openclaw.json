@@ -1,0 +1,32 @@
+{
+    "agent": {
+        "model": "anthropic/claude-sonnet-4-5-20250929",
+        "workspace": "/Volumes/CS_Stuff/PolyMarketBot"
+    },
+    "channels": {
+        "telegram": {
+            "enabled": true,
+            "botToken": "YOUR_TELEGRAM_BOT_TOKEN",
+            "dmPolicy": "open",
+            "allowFrom": ["YOUR_TELEGRAM_USER_ID"]
+        }
+    },
+    "skills": {
+        "entries": {
+            "btc-5m-trader": {
+                "enabled": true,
+                "env": {
+                    "CHAINSTACK_NODE": "https://polygon-mainnet.core.chainstack.com/YOUR_KEY",
+                    "POLYCLAW_PRIVATE_KEY": "0xYOUR_PRIVATE_KEY",
+                    "OPENROUTER_API_KEY": "sk-or-v1-YOUR_KEY",
+                    "BINANCE_API_URL": "https://api.binance.com",
+                    "HTTPS_PROXY": "",
+                    "CLOB_MAX_RETRIES": "10"
+                }
+            }
+        }
+    },
+    "cron": {
+        "enabled": true
+    }
+}

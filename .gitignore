@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+data/positions.json
+data/trade_history.json
+data/strategy_params.json
+memory/*.md
+MEMORY.md
+*.egg-info/
+.uv/
